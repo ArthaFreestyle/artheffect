@@ -358,12 +358,12 @@ class NightlyEnabledCallers(unittest.TestCase):
     """Producer and signer run only in their exact context, for the reviewed manual actors."""
 
     GUARDS = {
-        "nightly.yml": "github.repository == 'ArthaFreestyle/artheffect' && github.ref == 'refs/heads/main' && "
+        "nightly.yml": "github.repository == 'storytold/effectcraft' && github.ref == 'refs/heads/main' && "
                        "github.ref_type == 'branch' && (github.event_name == 'schedule' || "
                        "github.event_name == 'workflow_dispatch')",
-        "nightly-sign.yml": "github.repository == 'ArthaFreestyle/artheffect' && github.event_name == 'workflow_dispatch' && "
+        "nightly-sign.yml": "github.repository == 'storytold/effectcraft' && github.event_name == 'workflow_dispatch' && "
                             "github.ref == 'refs/heads/nightly-signer' && github.ref_type == 'branch'",
-        "nightly-dispatch.yml": "github.repository == 'ArthaFreestyle/artheffect' && github.event_name == 'workflow_run'",
+        "nightly-dispatch.yml": "github.repository == 'storytold/effectcraft' && github.event_name == 'workflow_run'",
     }
 
     def test_enabled_jobs_keep_exact_context_guards(self):

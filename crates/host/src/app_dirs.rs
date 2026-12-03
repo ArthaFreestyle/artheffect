@@ -68,7 +68,7 @@ pub fn current() -> &'static DataDir {
     DIR.get_or_init(|| {
         let exe = std::env::current_exe().ok();
         let env = |k: &str| std::env::var_os(k);
-        let d = resolve_with_profile(profile_root(), &env, exe.as_deref().and_then(Path::parent));
+        let d = resolve_with_profile(profile_root(), env, exe.as_deref().and_then(Path::parent));
         if let Some(w) = &d.warning {
             log::warn!("{w}");
         }
