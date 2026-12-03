@@ -42,7 +42,10 @@ fn setup() -> (Session, Ids) {
 }
 
 fn harness(s: Session) -> Harness<'static, ArtheffectApp> {
-    let mut h = Harness::builder().with_size(vec2(1600.0, 1000.0)).build_eframe(|_| ArtheffectApp::new(s));
+    let mut h = Harness::builder()
+        .with_size(vec2(1600.0, 1000.0))
+        .with_context_setup(artheffect_ui_egui::framework::install_headless)
+        .build_eframe(|_| ArtheffectApp::new(s));
     h.run_steps(4);
     h
 }

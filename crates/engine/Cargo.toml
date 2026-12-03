@@ -10,6 +10,7 @@ rust-version.workspace = true
 workspace = true
 
 [dependencies]
+craft-doc = { workspace = true }
 craft-docpath = { workspace = true }
 artheffect-time = { workspace = true }
 artheffect-geom = { workspace = true }
@@ -27,11 +28,13 @@ artheffect-model = { workspace = true }
 artheffect-lottie = { workspace = true }
 artheffect-interchange = { workspace = true }
 artheffect-psd = { workspace = true }
+artheffect-aep = { workspace = true }
 kurbo = { workspace = true }
 artheffect-svg = { workspace = true }
 artheffect-pdf = { workspace = true }
 serde = { workspace = true }
 serde_json = { workspace = true }
+sha2 = "0.10"
 thiserror = { workspace = true }
 log = { workspace = true }
 chrono = { workspace = true }
@@ -40,8 +43,12 @@ image = { workspace = true }
 web-time = { workspace = true }
 exr = { workspace = true }
 
+[dev-dependencies]
+artheffect-media = { workspace = true }
+
 # Native file identity and SAM 2 inference; browsers keep the built-in engines.
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+memory-stats = { workspace = true }
 same-file = { workspace = true }
 tempfile = { workspace = true }
 artheffect-sam2 = { workspace = true }

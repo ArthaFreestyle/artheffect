@@ -16,6 +16,7 @@ artheffect-color = { workspace = true }
 artheffect-keyframe = { workspace = true }
 artheffect-project = { workspace = true }
 artheffect-raster = { workspace = true }
+half = { workspace = true }
 artheffect-path = { workspace = true }
 artheffect-text = { workspace = true }
 artheffect-effects = { workspace = true }
@@ -26,3 +27,6 @@ rayon = { workspace = true }
 web-time = { workspace = true }
 serde = { workspace = true }
 log = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

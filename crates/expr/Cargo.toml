@@ -11,6 +11,7 @@ workspace = true
 
 [dependencies]
 artheffect-time = { workspace = true }
+artheffect-effects = { workspace = true }
 artheffect-geom = { workspace = true }
 artheffect-keyframe = { workspace = true }
 serde_json = { workspace = true }
@@ -25,5 +26,4 @@ boa_engine = { workspace = true, features = ["js"] }
 
 [dev-dependencies]
 artheffect-color = { workspace = true }
-artheffect-effects = { workspace = true }
 artheffect-text = { workspace = true }
