@@ -14,5 +14,6 @@ artheffect-geom = { workspace = true }
 artheffect-keyframe = { workspace = true }
 artheffect-raster = { workspace = true }
 kurbo = { workspace = true }
+log = { workspace = true }
 tiny-skia = { workspace = true }
 linesweeper = "0.5"

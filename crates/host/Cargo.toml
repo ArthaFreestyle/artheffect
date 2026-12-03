@@ -18,16 +18,21 @@ artheffect-expr = { workspace = true }
 artheffect-script = { workspace = true }
 artheffect-export = { workspace = true }
 artheffect-plugin = { workspace = true }
+serde_json = { workspace = true }
 
 # WebAssembly effect plug-ins run in wasmi on native builds.
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
 artheffect-plugin = { workspace = true, features = ["wasm"] }
+# External effect helpers: separate processes, so their native code can't take the app down.
+artheffect-helper-host = { workspace = true }
 
 [dev-dependencies]
 serde_json = { workspace = true }
+tempfile = { workspace = true }
 artheffect-psd = { workspace = true }
 artheffect-svg = { workspace = true }
 artheffect-pdf = { workspace = true }
+craft-vectorcraft-format = { workspace = true }
 artheffect-raster = { workspace = true }
 artheffect-time = { workspace = true }
 artheffect-interchange = { workspace = true }
